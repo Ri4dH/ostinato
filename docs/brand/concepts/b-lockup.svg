@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 256" width="900" height="256" role="img"><title>Ostinato lockup (exploration: live text)</title>
+<g>
+<g transform="translate(-3 -8)"><polygon fill="#111" points="72,88 212,50.5 212,86.5 72,124"/>
+<rect fill="#111" x="80" y="90" width="22" height="112" rx="11"/>
+<rect fill="#111" x="135" y="74" width="22" height="128" rx="11"/>
+<rect fill="#111" x="190" y="59" width="22" height="143" rx="11"/>
+<ellipse fill="#111" cx="76" cy="200" rx="30" ry="22" transform="rotate(-22 76 200)"/>
+<ellipse fill="#111" cx="131" cy="200" rx="30" ry="22" transform="rotate(-22 131 200)"/>
+<ellipse fill="#111" cx="186" cy="200" rx="30" ry="22" transform="rotate(-22 186 200)"/>
+</g></g>
+<text x="280" y="170" font-family="SF Pro Rounded, ui-rounded, -apple-system, system-ui, sans-serif" font-weight="600" font-size="128" letter-spacing="-2" fill="#111">Ostinato</text>
+</svg>

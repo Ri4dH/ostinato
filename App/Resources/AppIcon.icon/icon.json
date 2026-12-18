@@ -2,25 +2,26 @@
   "fill-specializations" : [
     {
       "value" : {
-        "automatic-gradient" : "extended-srgb:0.00000,0.53333,1.00000,1.00000"
+        "linear-gradient" : [
+          "display-p3:0.54510,0.42353,0.94902,1.00000",
+          "display-p3:0.35686,0.24706,0.83922,1.00000"
+        ],
+        "orientation" : {
+          "start" : { "x" : 0.5, "y" : 0 },
+          "stop" : { "x" : 0.5, "y" : 1 }
+        }
       }
     },
     {
       "appearance" : "dark",
       "value" : {
         "linear-gradient" : [
-          "display-p3:0.00000,0.00000,0.00000,1.00000",
-          "extended-gray:0.00000,1.00000"
+          "display-p3:0.18039,0.13725,0.38039,1.00000",
+          "display-p3:0.07451,0.05882,0.16078,1.00000"
         ],
         "orientation" : {
-          "start" : {
-            "x" : 0.5,
-            "y" : 0
-          },
-          "stop" : {
-            "x" : 0.5,
-            "y" : 0.7
-          }
+          "start" : { "x" : 0.5, "y" : 0 },
+          "stop" : { "x" : 0.5, "y" : 1 }
         }
       }
     }
@@ -30,32 +31,21 @@
       "layers" : [
         {
           "hidden" : false,
-          "image-name" : "Gemini_Generated_Image_f76h9gf76h9gf76h.jpeg",
-          "name" : "Gemini_Generated_Image_f76h9gf76h9gf76h",
+          "image-name" : "notes.svg",
+          "name" : "notes",
           "opacity" : 1,
           "position" : {
-            "scale" : 0.78,
-            "translation-in-points" : [
-              -65.94162419157124,
-              34.56557389830073
-            ]
+            "scale" : 1,
+            "translation-in-points" : [ 0, 0 ]
           }
         }
       ],
-      "shadow" : {
-        "kind" : "neutral",
-        "opacity" : 0.5
-      },
-      "translucency" : {
-        "enabled" : true,
-        "value" : 0.5
-      }
+      "shadow" : { "kind" : "neutral", "opacity" : 0.5 },
+      "translucency" : { "enabled" : true, "value" : 0.4 }
     }
   ],
   "supported-platforms" : {
-    "circles" : [
-      "watchOS"
-    ],
+    "circles" : [ "watchOS" ],
     "squares" : "shared"
   }
 }

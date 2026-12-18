@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="t"><title id="t">Ostinato concept B: Beamed tally</title>
+<polygon fill="#111" points="40,96 216,48 216,80 40,128"/>
+<rect fill="#111" x="68" y="90" width="20" height="110" rx="10"/>
+<rect fill="#111" x="108" y="79" width="20" height="121" rx="10"/>
+<rect fill="#111" x="148" y="68" width="20" height="132" rx="10"/>
+<rect fill="#111" x="188" y="57" width="20" height="143" rx="10"/>
+<ellipse fill="#111" cx="66" cy="200" rx="22" ry="17" transform="rotate(-20 66 200)"/>
+<ellipse fill="#111" cx="106" cy="200" rx="22" ry="17" transform="rotate(-20 106 200)"/>
+<ellipse fill="#111" cx="146" cy="200" rx="22" ry="17" transform="rotate(-20 146 200)"/>
+<ellipse fill="#111" cx="186" cy="200" rx="22" ry="17" transform="rotate(-20 186 200)"/>
+</svg>

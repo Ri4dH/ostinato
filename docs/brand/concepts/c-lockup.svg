@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 256" width="900" height="256" role="img"><title>Ostinato lockup (exploration: live text)</title>
+<g>
+<rect fill="#111" x="24" y="40" width="16" height="176" rx="8"/>
+<rect fill="#111" x="216" y="40" width="16" height="176" rx="8"/>
+<rect fill="#111" x="110" y="52" width="36" height="152" rx="18" transform="rotate(30 128 128)"/>
+<circle cx="88" cy="96" r="20" fill="#111"/><circle cx="168" cy="160" r="20" fill="#111"/>
+</g>
+<text x="280" y="170" font-family="SF Pro Rounded, ui-rounded, -apple-system, system-ui, sans-serif" font-weight="600" font-size="128" letter-spacing="-2" fill="#111">Ostinato</text>
+</svg>
